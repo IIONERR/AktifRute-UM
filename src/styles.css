@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Manrope", "DM Sans", ui-sans-serif, sans-serif;
+  --color-paper: #f3f5ef;
+  --color-ink: #142824;
+  --color-muted: #52635b;
+  --color-line: #d5dece;
+  --color-card: #fffcf7;
+  --color-green: #1c6b58;
+  --color-green-dark: #12483c;
+  --color-green-soft: #e5f2eb;
+  --color-lime: #d7ec8c;
+  --color-on-green: #f4faf6;
+  --color-danger: #9d3434;
+  --color-danger-soft: #fdeeee;
+  --color-pin-basket: #1d4c04;
+  --color-pin-voli: #f5e600;
+  --color-pin-stadion: #6505ff;
+  --color-pin-kolam: #05cbfc;
+  --color-pin-pantai: #ffc3dc;
+  --color-pin-tenis: #ffffff;
+  --color-pin-lab: #e10600;
+  --color-pin-a2: #ffe600;
+  --shadow-card: 0 16px 40px rgba(20, 40, 34, 0.08);
+  --shadow-float: 0 18px 50px rgba(20, 40, 34, 0.16);
+  --radius-card: 1.35rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    text-wrap: pretty;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  ::selection {
+    background: var(--color-lime);
+    color: var(--color-ink);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

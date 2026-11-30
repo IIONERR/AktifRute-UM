@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "AktifRute UM",
+      "hasCanvas": false,
+      "bodyTextLen": 3164,
+      "bodyTextHash": "e12a866d957acc30ce9526bd4c9cb5d8c0d0db8c92e1028606d490cc7025e5ca",
+      "bodyTextPrefix": "AktifRute Universitas Negeri Malang Peta Fasilitas ? Masuk DELAP",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/built-2.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "AktifRute UM",
+      "hasCanvas": false,
+      "bodyTextLen": 3149,
+      "bodyTextHash": "adf33c3fa6c98d37d0cb2420499721cd84ba0afdec9c2690b56936f015e8d3a0",
+      "bodyTextPrefix": "AktifRute Universitas Negeri Malang ? Masuk DELAPAN FASILITAS TE",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/built-2-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/built-2.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
